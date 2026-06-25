@@ -3,7 +3,7 @@
 An AI-native full-stack mobile application that gamifies local civic action. It allows citizens to map real-world neighborhood infrastructure issues (like potholes and hazards), earn verified Civic XP, and redeem neighborhood store vouchers.
 
 ## 🚀 Live Demo
-[PASTE YOUR DEPLOYED GOOGLE CLOUD RUN LINK HERE]
+(https://community-hero-1009701768073.us-west1.run.app)
 
 ## ✨ Key Features
 * **Interactive Live Mapping:** Displays localized civic event pins utilizing mobile browser-level HTML5 geolocation coordinates.
